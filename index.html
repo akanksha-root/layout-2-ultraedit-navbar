@@ -1,0 +1,204 @@
+<!-- ultra edit navebar clone practice -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ultraEdit navbar clone</title>
+    <link rel="icon" href="https://www.ultraedit.com/favicon.ico" type="image">
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+        }
+     @media (max-width: 768px) 
+      {
+        .nav {
+                 flex-wrap: wrap; /* allows wrapping if needed */
+                 justify-content: space-between;
+                padding: 10px;
+             }
+
+        .nav-center ul {
+                          gap: 15px;
+                          font-size: 12px; 
+                        }
+
+        .nav-right ul {
+                         gap: 10px;
+                          padding-top: 8px;
+                      }
+
+        .logo img {
+                       width: 140px; /* reduce logo size */
+                  }
+
+        .btn button {
+                      padding: 8px 10px;
+                      font-size: 13px;
+                    }
+
+        .langbox span {
+                        font-size: 12px;
+                      }
+    }     
+
+
+        .logo img
+        {
+          width:174px ;
+        }
+
+        .nav
+           {
+              padding: 15px;
+              display:flex;
+              justify-content: space-around;
+            }
+        .nav-center ul
+                      {
+                        display: flex;
+                         gap: 30px;
+                      }
+        .nav-center  ul li
+                          {
+                            list-style: none;
+                            font-family: Verdana, Geneva, Tahoma, sans-serif;
+                            font-size: 14px;
+                            font-weight: 400;
+                             padding-top: 20px;
+                          }
+        .arrow
+        {
+            display: flex;
+            align-items: center;
+        }
+        .arrow:hover span 
+        {
+            color: #555a5d;
+        }
+       .arrow:hover svg path
+        {
+          stroke: #555a5d;
+       } 
+
+        .nav-right  ul li
+        {
+             list-style: none;
+        }
+        .nav-right ul
+        {
+            display: flex;
+            gap: 15px;
+            padding-top: 12px;
+        }
+        .btn button
+         {
+            color: rgb(55, 53, 53);
+            background-color:white;
+            border:2px solid;
+            padding: 10px 13px;
+            font-weight: bold;
+            font-size:15px;
+            border-radius: 4px;
+        }
+        .btn button:hover{
+          color: #555a5d;
+        }        
+        .langbox 
+        {
+              display: flex;
+              align-items: center;
+              gap: 2px; /* space between image and text */
+              padding: 5px 10px;
+        }
+        .langbox span 
+        {
+            font-size:13px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .lang{
+            height: 30px;
+        }
+        .langbox:hover span 
+        {
+            color: #555a5d;
+        }
+        .search-icon
+        {
+              height: 20px;
+              padding-top: 8px;  
+        }
+    </style>
+
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+
+            <div class="logo">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Frame-1-2.png" alt=" ultraedit logo image">
+            </div>
+
+              <div class="nav-center">
+                <ul>
+                    <li class="arrow">
+                        <span>Product</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg> 
+                    </li>
+                    
+                    <li class="arrow">
+                        <span>Pricing</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg> 
+                    </li>
+                    <li class="arrow">
+                        <span> Resources</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg> 
+                    </li>
+                    <li class="arrow">
+                        <span>Our Company</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg> 
+                    </li>
+                     
+                </ul>
+            </div>
+
+        <div class="nav-right">
+        <ul> 
+                   
+                <li>
+                    <div class="btn">
+                    <button>BUY NOW</button>
+                    </div>
+                </li>
+                
+                <li>
+                    <div class="langbox">
+                     <img class="lang"src="https://tse2.mm.bing.net/th/id/OIP.8rVaY5abhHGUWsrApYP1igHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="lang-icon">
+                     <!-- <p>English</p> -->
+                      <span>English</span>
+                      </div>
+                </li>
+
+              <li>
+                <div class="search">
+                <img src="https://cdn-icons-png.flaticon.com/512/1261/1261278.png" alt="Search-icon" class="search-icon" >
+                 </div>
+            </li>
+    </ul>
+    </div>
+  
+            </div>
+        </nav>
+    </header>
+</body>
+</html>
